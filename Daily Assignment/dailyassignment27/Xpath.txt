@@ -1,0 +1,26 @@
+XPATH QUESTIONS AND ANSWERS
+
+https://files.wiseapp.live/upload_files/6932afb3c05630afe5a997f1/upload_a3464ada-0e0f-48ba-b245-cb7e0cb2d1b4.html   :     WEB PAGE
+
+QUESTIONS
+----------
+1. reach rahul sharma using text
+2. reach 79999 using class
+3. reach laptop using text and startswith
+4. reach java from there go to table tag
+5. go to label i agree to terms using text() and contains
+
+
+
+ANSWERS
+--------
+
+1. //*[text()='Rahul Sharma']
+
+2. (//*[@class='price'])[1]
+
+3. //*[starts-with(text(),'Laptop')]
+
+4. //*[starts-with(text(),'Java')]/parent::*/parent::*/parent::*
+
+5. //*[contains(text(),'agree')]
